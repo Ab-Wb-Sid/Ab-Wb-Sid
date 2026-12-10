@@ -1,11 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:1a1a2e&height=140&section=header&text=Abdul%20Wahab%20Siddiqi&fontSize=42&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=Software%20Engineering%20Student%20%7C%20AI%20Builder%20%7C%20Open%20to%20Internships&descAlignY=62&descSize=15&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:1a1a2e&height=140&section=header&text=Abdul%20Wahab%20Siddiqi&fontSize=42&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=AI-First%20Software%20Engineer&descAlignY=62&descSize=15&descAlign=50" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%F0%9F%8E%93;AI+%26+Automation+Builder+%F0%9F%A4%96;Problem+Solver+%26+Builder+%F0%9F%9A%80;Open+to+SE+Internships+%E2%9C%85" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=AI-First+Software+Engineer+%F0%9F%A4%96;Building+AI-Powered+Software+%F0%9F%9A%80;Backend+%26+Full-Stack+Developer" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/💼%20Open%20to-Software%20Engineering%20Internships-22c55e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/💼%20Open%20to-Software%20Engineering%20Roles-22c55e?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ passionate_about:
   - 🤝 Collaborative building and open source
 
 open_to:
-  - Software Engineering internships (on-site or remote)
+  - Software Engineering roles (on-site or remote)
   - Backend / full-stack development roles
   - AI & automation project collaborations
   - Hackathons and competitive programming
@@ -80,48 +80,27 @@ open_to:
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 AI Automation Workflow Builder</h3>
-      <p><b>Python · Node.js · Express.js · OpenAI API</b></p>
-      <p>An AI-powered hub that processes inbound messages, generates GPT-based replies and PDF quotations, and logs records to Google Sheets — targeting ~60% reduction in manual SME workflows.</p>
-      <p>
-        <a href="https://github.com/Ab-Wb-Sid/AI-Automation-Workflow-Builder">
-          <img src="https://img.shields.io/badge/Source Code-View-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
-        </a>
-      </p>
+    <td width="33%" valign="top">
+      <h3>Emblic-Plus</h3>
+      <p><a href="https://github.com/Ab-Wb-Sid/Emblic-Plus">View repository</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🔍 Plagiarism Detection Engine</h3>
-      <p><b>C++ · NLP · Rabin-Karp Algorithm</b></p>
-      <p>Detection engine using 5+ NLP techniques — tokenization, stemming, cosine similarity, and n-gram hashing — to identify exact and semantically similar passages across 3 levels of granularity.</p>
-      <p>
-        <a href="https://github.com/Ab-Wb-Sid/Plagiarism-Detection-System">
-          <img src="https://img.shields.io/badge/Source Code-View-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
-        </a>
-      </p>
+    <td width="33%" valign="top">
+      <h3>Garbage-Classification</h3>
+      <p><a href="https://github.com/Ab-Wb-Sid/TrashCan__Garbage-Classification-from-Image">View repository</a></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
-      <h3>🏓 Ping-Pong Game</h3>
-      <p><b>Java · JavaFX</b></p>
-      <p>Real-time two-player arcade game with animation timelines, collision detection, scorekeeping, and smooth 60fps rendering.</p>
-      <p>
-        <a href="https://github.com/Ab-Wb-Sid/Ping-Pong-Ball-Game-JavaANDJavaFX">
-          <img src="https://img.shields.io/badge/Source Code-View-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
-        </a>
-      </p>
+    <td width="33%" valign="top">
+      <h3>Leadosphere</h3>
+      <p><a href="https://github.com/Ab-Wb-Sid/Leadosphere">View repository</a></p>
     </td>
   </tr>
 </table>
-
 ---
 
 ## 🏗️ What I'm Currently Working On
 
 - 🤖 Building **AI automation systems** integrating WhatsApp, Gmail, and Google Sheets APIs
 - 📚 Deepening knowledge in **Django, FastAPI, system design**, and applied AI
-- 🛠️ Sharpening **DSA and competitive programming** skills for internship prep
+- 🛠️ Sharpening **DSA and competitive programming** skills for technical interviews
 - 🌐 Iterating on my **personal portfolio** at [ab-wb-sid-portfolio.netlify.app](https://ab-wb-sid-portfolio.netlify.app)
 
 ---
@@ -176,7 +155,7 @@ open_to:
 
 ## 📬 Let's Connect
 
-I'm actively looking for **Software Engineering internships** — on-site or remote.  
+I'm looking for **Software Engineering roles** — on-site or remote.
 If you're hiring, collaborating on something cool, or just want to talk tech — reach out.
 
 <p align="center">
