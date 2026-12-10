@@ -80,17 +80,37 @@ open_to:
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>Emblic-Plus</h3>
-      <p><a href="https://github.com/Ab-Wb-Sid/Emblic-Plus">View repository</a></p>
+    <td width="50%" valign="top">
+      <h3>🛍️ Emblic-Plus</h3>
+      <p><b>MongoDB · Express.js · React · Node.js</b></p>
+      <p>A full-stack e-commerce store for a hair-oil brand, with a React storefront, Express and MongoDB backend, and a separate admin dashboard for managing products, orders, coupons, and store settings.</p>
+      <p>
+        <a href="https://github.com/Ab-Wb-Sid/Emblic-Plus">
+          <img src="https://img.shields.io/badge/Source Code-View-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
+        </a>
+      </p>
     </td>
-    <td width="33%" valign="top">
-      <h3>Garbage-Classification</h3>
-      <p><a href="https://github.com/Ab-Wb-Sid/TrashCan__Garbage-Classification-from-Image">View repository</a></p>
+    <td width="50%" valign="top">
+      <h3>♻️ Garbage-Classification</h3>
+      <p><b>Python · scikit-learn · Computer Vision · DeiT-Tiny</b></p>
+      <p>TrashCan classifies images into cardboard, glass, metal, paper, plastic, or trash, reports prediction confidence, and offers a disposal tip. It compares HOG and colour features with frozen Vision Transformer embeddings and several scikit-learn classifiers.</p>
+      <p>
+        <a href="https://github.com/Ab-Wb-Sid/TrashCan__Garbage-Classification-from-Image">
+          <img src="https://img.shields.io/badge/Source Code-View-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
+        </a>
+      </p>
     </td>
-    <td width="33%" valign="top">
-      <h3>Leadosphere</h3>
-      <p><a href="https://github.com/Ab-Wb-Sid/Leadosphere">View repository</a></p>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <h3>🎯 Leadosphere</h3>
+      <p><b>FastAPI · Next.js · PostgreSQL · Docker · n8n</b></p>
+      <p>An internal lead-generation platform foundation, set up as a full-stack application with Docker Compose, database migrations, and backend and frontend services. The repository is currently in its bootstrap stage.</p>
+      <p>
+        <a href="https://github.com/Ab-Wb-Sid/Leadosphere">
+          <img src="https://img.shields.io/badge/Source Code-View-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
+        </a>
+      </p>
     </td>
   </tr>
 </table>
